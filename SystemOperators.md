@@ -11,7 +11,8 @@ There are three kinds of operators used by the parser:
 #Meta-operators#
 
 As meta-operators I mean special one-character operators (may be they are not operators in all prolog versions but it is useful to make them as operators to parse prolog files) `(,),[,],|,.`
-System operators
+
+#System operators#
 
 The System operators are standard prolog operators which will be used for parsing and you can see their definition within the PrologParser? class, and now they are defined with below parameters (if describe them by the standard prolog way):
 
